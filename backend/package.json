@@ -1,0 +1,13 @@
+{
+  "name": "learnlynk-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "deploy": "supabase functions deploy create-task",
+    "serve": "supabase functions serve create-task"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.1"
+  }
+}
